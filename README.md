@@ -1,0 +1,1 @@
+Create a browser-based study planner app named StudySprint with a form to log Date, Subject, Minutes studied, and Confidence rating, plus a dashboard showing total studied hours, subject breakdown, and smart alerts.
